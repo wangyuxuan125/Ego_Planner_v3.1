@@ -1,0 +1,23 @@
+roslaunch ego_planner run_map_only.launch \
+
+
+roslaunch ego_planner run_planner_only.launch \
+    drone_id:=0 \
+    map_size_x:=50 \
+    map_size_y:=50 \
+    map_size_z:=3 \
+    odom_topic:=visual_slam/odom \
+    flight_type:=2 \
+    point_num:=1 \
+    target0_x:=15.0 \
+    target0_y:=12.0 \
+    target0_z:=1.0
+    method_variant:=full
+    
+roslaunch ego_planner run_planner_only.launch method_variant:=full
+roslaunch ego_planner run_planner_only.launch method_variant:=safe_guidance
+roslaunch ego_planner run_planner_only.launch method_variant:=multi_guidance
+    
+同一张随机地图反复跑不同版本
+<param name="ObstacleShape/use_fixed_seed" value="true"/>
+

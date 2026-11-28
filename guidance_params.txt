@@ -1,0 +1,38 @@
+./param_search.txt:29:./exp_logs/merge_exp_logs.py:89:        beta_max=('beta', 'max'),
+./param_search.txt:317:./exp_logs/merged/all_replan_logs_enriched.csv:1:group_name,group_dir,method,replan_id,success,fail_reason,total_ms,init_ms,opt_ms,path_length,traj_duration,case_name,scene_id,seed_id,scene_name,piece_count,obs_count_sum,obs_count_mean,rho_mean,rho_max,kappa_mean,kappa_max,clearance_min,clearance_mean,delta_mean,delta_max,beta_mean,beta_max,avg_shift_mean,avg_shift_max,max_shift_max,safe_shift_mean,safe_shift_max,safe_dir_valid_sum,d_sample_y_mean,d_sample_z_mean,d_minvo_y_mean,d_minvo_z_mean,d_raw_y_mean,d_raw_z_mean,d_bar_y_mean,d_bar_z_mean,d_bar_y_max,d_bar_z_max,clip_x_count,clip_y_count,clip_z_count,w_sample_mean,w_minvo_mean,clip_x_ratio,clip_y_ratio,clip_z_ratio
+./param_search.txt:398:./exp_logs/merged/piece_aggregated_to_replan.csv:1:group_name,group_dir,case_name,scene_id,scene_name,seed_id,replan_id,piece_count,obs_count_sum,obs_count_mean,rho_mean,rho_max,kappa_mean,kappa_max,clearance_min,clearance_mean,delta_mean,delta_max,beta_mean,beta_max,avg_shift_mean,avg_shift_max,max_shift_max,safe_shift_mean,safe_shift_max,safe_dir_valid_sum,d_sample_y_mean,d_sample_z_mean,d_minvo_y_mean,d_minvo_z_mean,d_raw_y_mean,d_raw_z_mean,d_bar_y_mean,d_bar_z_mean,d_bar_y_max,d_bar_z_max,clip_x_count,clip_y_count,clip_z_count,w_sample_mean,w_minvo_mean,clip_x_ratio,clip_y_ratio,clip_z_ratio
+./param_search.txt:2166:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:1424:          rho_n = clampUnit(rho_raw / std::max(guide_rho_ref_, 1e-3));
+./param_search.txt:2167:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:1486:          beta = guide_beta_min_ + rho_n * (guide_beta_max_ - guide_beta_min_);
+./param_search.txt:2168:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:1498:          beta = guide_beta_min_ + score * (guide_beta_max_ - guide_beta_min_);
+./param_search.txt:2169:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2477:    nh.param("adaptive_guidance/beta_min", guide_beta_min_, 0.15);
+./param_search.txt:2170:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2478:    nh.param("adaptive_guidance/beta_max", guide_beta_max_, 0.45);
+./param_search.txt:2171:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2481:    nh.param("adaptive_guidance/rho_ref", guide_rho_ref_, 250.0);
+./param_search.txt:2186:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2598:             guide_beta_min_,
+./param_search.txt:2187:./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2599:             guide_beta_max_,
+./param_search.txt:3734:./src/planner/plan_manage/launch/include/advanced_param.xml:57:    <param name="adaptive_guidance/beta_min" value="0.15"/>
+./param_search.txt:3735:./src/planner/plan_manage/launch/include/advanced_param.xml:58:    <param name="adaptive_guidance/beta_max" value="0.45"/>
+./param_search.txt:3736:./src/planner/plan_manage/launch/include/advanced_param.xml:62:    <param name="adaptive_guidance/rho_ref" value="250.0"/>
+./param_search.txt:3760:./src/planner/traj_opt/include/optimizer/poly_traj_optimizer.h:126:    double guide_beta_min_ = 0.15;
+./param_search.txt:3761:./src/planner/traj_opt/include/optimizer/poly_traj_optimizer.h:127:    double guide_beta_max_ = 0.45;
+./param_search.txt:3762:./src/planner/traj_opt/include/optimizer/poly_traj_optimizer.h:134:    double guide_rho_ref_ = 250.0;
+./param_search.txt:6653:./src/uav_simulator/so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/lorenz_parameters.cu:251:    const value_type beta_min = 0.0 , beta_max = 56.0;
+./param_search.txt:6654:./src/uav_simulator/so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/lorenz_parameters.cu:253:        beta_host[i] = beta_min + value_type( i ) * ( beta_max - beta_min ) / value_type( N - 1 );
+./exp_logs/merge_exp_logs.py:89:        beta_max=('beta', 'max'),
+./exp_logs/merged/piece_aggregated_to_replan.csv:1:group_name,group_dir,case_name,scene_id,scene_name,seed_id,replan_id,piece_count,obs_count_sum,obs_count_mean,rho_mean,rho_max,kappa_mean,kappa_max,clearance_min,clearance_mean,delta_mean,delta_max,beta_mean,beta_max,avg_shift_mean,avg_shift_max,max_shift_max,safe_shift_mean,safe_shift_max,safe_dir_valid_sum,d_sample_y_mean,d_sample_z_mean,d_minvo_y_mean,d_minvo_z_mean,d_raw_y_mean,d_raw_z_mean,d_bar_y_mean,d_bar_z_mean,d_bar_y_max,d_bar_z_max,clip_x_count,clip_y_count,clip_z_count,w_sample_mean,w_minvo_mean,clip_x_ratio,clip_y_ratio,clip_z_ratio
+./exp_logs/merged/all_replan_logs_enriched.csv:1:group_name,group_dir,method,replan_id,success,fail_reason,total_ms,init_ms,opt_ms,path_length,traj_duration,case_name,scene_id,seed_id,scene_name,piece_count,obs_count_sum,obs_count_mean,rho_mean,rho_max,kappa_mean,kappa_max,clearance_min,clearance_mean,delta_mean,delta_max,beta_mean,beta_max,avg_shift_mean,avg_shift_max,max_shift_max,safe_shift_mean,safe_shift_max,safe_dir_valid_sum,d_sample_y_mean,d_sample_z_mean,d_minvo_y_mean,d_minvo_z_mean,d_raw_y_mean,d_raw_z_mean,d_bar_y_mean,d_bar_z_mean,d_bar_y_max,d_bar_z_max,clip_x_count,clip_y_count,clip_z_count,w_sample_mean,w_minvo_mean,clip_x_ratio,clip_y_ratio,clip_z_ratio
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:1424:          rho_n = clampUnit(rho_raw / std::max(guide_rho_ref_, 1e-3));
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:1486:          beta = guide_beta_min_ + rho_n * (guide_beta_max_ - guide_beta_min_);
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:1498:          beta = guide_beta_min_ + score * (guide_beta_max_ - guide_beta_min_);
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2477:    nh.param("adaptive_guidance/beta_min", guide_beta_min_, 0.15);
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2478:    nh.param("adaptive_guidance/beta_max", guide_beta_max_, 0.45);
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2481:    nh.param("adaptive_guidance/rho_ref", guide_rho_ref_, 250.0);
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2598:             guide_beta_min_,
+./src/planner/traj_opt/src/poly_traj_optimizer.cpp:2599:             guide_beta_max_,
+./src/planner/plan_manage/launch/include/advanced_param.xml:57:    <param name="adaptive_guidance/beta_min" value="0.15"/>
+./src/planner/plan_manage/launch/include/advanced_param.xml:58:    <param name="adaptive_guidance/beta_max" value="0.45"/>
+./src/planner/plan_manage/launch/include/advanced_param.xml:62:    <param name="adaptive_guidance/rho_ref" value="250.0"/>
+./src/planner/traj_opt/include/optimizer/poly_traj_optimizer.h:126:    double guide_beta_min_ = 0.15;
+./src/planner/traj_opt/include/optimizer/poly_traj_optimizer.h:127:    double guide_beta_max_ = 0.45;
+./src/planner/traj_opt/include/optimizer/poly_traj_optimizer.h:134:    double guide_rho_ref_ = 250.0;
+./src/uav_simulator/so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/lorenz_parameters.cu:251:    const value_type beta_min = 0.0 , beta_max = 56.0;
+./src/uav_simulator/so3_quadrotor_simulator/include/ode/libs/numeric/odeint/examples/thrust/lorenz_parameters.cu:253:        beta_host[i] = beta_min + value_type( i ) * ( beta_max - beta_min ) / value_type( N - 1 );
